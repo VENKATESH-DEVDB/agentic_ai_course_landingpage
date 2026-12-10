@@ -557,6 +557,7 @@
         <img src="assets/brand-monk-academy.png" alt="Brand Monk Academy logo" width="128" height="83" decoding="async"
           fetchpriority="high" />
       </a>
+      <a class="wm-btn wm-nav-cta" href="#register-form">Reserve Now</a>
     </div>
   </header>
   <div class="wm-banner" role="status" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"
@@ -572,7 +573,7 @@
         <div class="lg-grid">
           <div class="lg-copy">
             <h1 class="wm-rise wm-d1" id="hero-title"><span style="color:#fff">Ignoring AI Skills Today Puts Your Career
-                at Risk Tomorrow!</span></h1>
+                at</span> <span class="wm-grad-text">Risk Tomorrow!</span></h1>
             <p class="lg-first wm-rise wm-d2">Build Agentic AI Skills, Unlock Career Opportunities &amp;
               <span class="wm-grad-text">Grow Your Earning Potential.</span>
             </p>
@@ -630,31 +631,67 @@
                       <select class="form_input form_select w-input" data-name="Background" id="background"
                         name="Background" required>
                         <option value="">Select your background</option>
-                        <option value="student">College Student</option>
+                        <option value="student-fresher">Student / Fresher</option>
                         <option value="professional">Working Professional</option>
-                        <option value="fresher">Job Seeker / Fresher</option>
-                        <option value="business">Business Owner / Entrepreneur</option>
-                        <option value="freelancer">Freelancer</option>
-                        <option value="ai-enthusiast">AI Enthusiast</option>
+                        <option value="business">Business Owner</option>
                       </select>
                     </div>
-                    <div class="form_field-wrapper span-2 lg-dyn" data-show="student" hidden>
-                      <label class="form_label" for="study-year">Current Year of Study *</label>
-                      <select class="form_input form_select w-input" data-name="Study Year" id="study-year"
-                        name="Study-Year" required disabled>
-                        <option value="">Select your year</option>
-                        <option value="1st Year">1st Year</option>
-                        <option value="2nd Year">2nd Year</option>
-                        <option value="3rd Year">3rd Year</option>
-                        <option value="4th Year">4th Year</option>
-                        <option value="Postgraduate / Other">Postgraduate / Other</option>
-                      </select>
+                    <div class="form_field-wrapper span-2 lg-dyn" data-show="student-fresher" hidden>
+                      <div class="form_field-wrapper span-2">
+                        <label class="form_label" for="sf-q1">Will AI affect your job opportunities? *</label>
+                        <select class="form_input form_select w-input" id="sf-q1" name="AI-Affect-Job" required disabled>
+                          <option value="">Select one</option>
+                          <option>Yes, a lot.</option>
+                          <option>Maybe.</option>
+                          <option>Not sure.</option>
+                        </select>
+                      </div>
+                      <div class="form_field-wrapper span-2">
+                        <label class="form_label" for="sf-q2">Can you compete without AI skills? *</label>
+                        <select class="form_input form_select w-input" id="sf-q2" name="Compete-Without-AI" required disabled>
+                          <option value="">Select one</option>
+                          <option>Yes, I can.</option>
+                          <option>No, I need AI skills.</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="form_field-wrapper span-2 lg-dyn" data-show="professional" hidden>
+                      <div class="form_field-wrapper span-2">
+                        <label class="form_label" for="wp-q1">Will AI put your job at risk? *</label>
+                        <select class="form_input form_select w-input" id="wp-q1" name="AI-Job-Risk" required disabled>
+                          <option value="">Select one</option>
+                          <option>High risk.</option>
+                          <option>Medium risk.</option>
+                          <option>Low risk.</option>
+                        </select>
+                      </div>
+                      <div class="form_field-wrapper span-2">
+                        <label class="form_label" for="wp-q2">Are you ready for AI changes? *</label>
+                        <select class="form_input form_select w-input" id="wp-q2" name="Ready-For-AI" required disabled>
+                          <option value="">Select one</option>
+                          <option>Fully ready.</option>
+                          <option>Need upskilling.</option>
+                        </select>
+                      </div>
                     </div>
                     <div class="form_field-wrapper span-2 lg-dyn" data-show="business" hidden>
-                      <label class="form_label" for="business-name">What business are you in / Business name *</label>
-                      <input class="form_input w-input" data-name="Business Name" id="business-name" maxlength="256"
-                        name="Business-Name" placeholder="e.g. Retail store, E-commerce, Agency" required disabled
-                        type="text" />
+                      <div class="form_field-wrapper span-2">
+                        <label class="form_label" for="bo-q1">Will AI competitors affect your business? *</label>
+                        <select class="form_input form_select w-input" id="bo-q1" name="AI-Competitors" required disabled>
+                          <option value="">Select one</option>
+                          <option>Definitely.</option>
+                          <option>Maybe.</option>
+                          <option>Not sure.</option>
+                        </select>
+                      </div>
+                      <div class="form_field-wrapper span-2">
+                        <label class="form_label" for="bo-q2">Can you grow without AI? *</label>
+                        <select class="form_input form_select w-input" id="bo-q2" name="Grow-Without-AI" required disabled>
+                          <option value="">Select one</option>
+                          <option>Yes, for now.</option>
+                          <option>No, AI is essential.</option>
+                        </select>
+                      </div>
                     </div>
                     <button class="button is-form-submit submit-btn w-button" type="submit">Reserve My Seat →</button>
                     <p class="lg-stepnote">Instant WhatsApp community invite on the next page.</p>
@@ -883,19 +920,10 @@
         <div class="wm-sec-head">
           <h2 id="gains-title"><span class="wm-grad-text">What You'll Gain From This Webinar</span></h2>
         </div>
-        <div class="webinar-books" role="group" aria-label="Webinar book covers">
-          <figure class="webinar-book">
-            <img src="assets/img/webinar-covers/agentic-ai-roadmap.png"
-              alt="Agentic AI implementation roadmap book cover" loading="lazy" decoding="async" />
-          </figure>
-          <figure class="webinar-book">
-            <img src="assets/img/webinar-covers/agentic-ai-careers.png" alt="Agentic AI career opportunities book cover"
-              loading="lazy" decoding="async" />
-          </figure>
-          <figure class="webinar-book">
-            <img src="assets/img/webinar-covers/hands-on-ai-tools.png" alt="Hands-on AI tools book cover" loading="lazy"
-              decoding="async" />
-          </figure>
+        <div class="curr-grid" style="margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;">
+          <img src="assets/gain-1.jpeg" alt="Webinar Gain 1" style="width:100%;height:auto;border-radius:10px;display:block;" loading="lazy" decoding="async"/>
+          <img src="assets/gain-2.jpeg" alt="Webinar Gain 2" style="width:100%;height:auto;border-radius:10px;display:block;" loading="lazy" decoding="async"/>
+          <img src="assets/gain-3.jpeg" alt="Webinar Gain 3" style="width:100%;height:auto;border-radius:10px;display:block;" loading="lazy" decoding="async"/>
         </div>
       </div>
     </section>
@@ -918,7 +946,7 @@
     <section class="wm-section" id="placement-highlights" aria-labelledby="placement-title">
       <div class="wm-wrap">
         <div class="wm-sec-head">
-          <h2 id="placement-title"><span class="wm-grad-text">PLACEMENT HIGHLIGHTS</span></h2>
+          <h2 id="placement-title"><span class="wm-grad-text">OUR RECENT PLACEMENTS</span></h2>
         </div>
         <div class="placement-marquee">
           <div class="placement-track">
@@ -1115,8 +1143,7 @@
           var bgLabel = bgSelect.options[bgSelect.selectedIndex].text;
           var detail = [];
           if (bgVal === 'professional') detail.push(fieldVal('experience') + ' experience', fieldVal('salary') ? 'salary ' + fieldVal('salary') : '');
-          if (bgVal === 'fresher') detail.push(fieldVal('qualification'), 'graduated ' + fieldVal('passing-year'));
-          if (bgVal === 'student') detail.push(fieldVal('degree'), fieldVal('study-year'));
+          if (bgVal === 'student-fresher') detail.push(fieldVal('study-year'));
           if (bgVal === 'business') detail.push(fieldVal('business-name'));
           detail = detail.filter(Boolean);
 

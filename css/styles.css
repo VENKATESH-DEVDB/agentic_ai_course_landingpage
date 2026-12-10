@@ -853,7 +853,14 @@ img {
 
 @media (max-width: 767px) {
   #webinar-gains .webinar-books {
-    justify-content: flex-start
+    flex-direction: column;
+    justify-content: center;
+    overflow-x: visible
+  }
+
+  #webinar-gains .webinar-book {
+    flex-basis: auto;
+    height: clamp(220px, 32.35vw, 353px)
   }
 }
 
