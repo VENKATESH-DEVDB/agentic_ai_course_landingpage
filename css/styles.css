@@ -856,8 +856,7 @@ dialog.bma-dialog::backdrop{background:rgba(10,14,35,.78);backdrop-filter:blur(4
   .dk-only{display:none !important}
   .hm-only{display:block}
 
-  /* phones: no top urgency banner (hero moves up) and no Download Brochure / Explore the Course buttons */
-  .wm-banner{display:none}
+  /* phones: no Download Brochure / Explore the Course buttons */
   .hm-ctas{display:none !important}
 
   /* headline: heavier sans, tighter tracking; gradient kept on phones too */
