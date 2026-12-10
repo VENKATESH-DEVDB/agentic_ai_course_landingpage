@@ -558,8 +558,8 @@ gtag('js', new Date());
       <div class="wm-wrap">
         <div class="lg-grid">
           <div class="lg-copy">
-            <h1 class="wm-rise wm-d1" id="hero-title"><span style="color:#fff">Ignoring AI Skills Today Puts Your Career at Risk Tomorrow!</span> <span class="wm-grad-text">Are You Ready?</span></h1>
-            <p class="lg-first wm-rise wm-d2">Build In-Demand Agentic AI Skills, Explore New Career Opportunities, and <span class="wm-grad-text">Increase Your Earning Potential.</span></p>
+            <h1 class="wm-rise wm-d1" id="hero-title"><span style="color:#fff">How to Earn ₹50,000 – ₹1,00,000 Per Month Through</span> <span class="wm-grad-text">Digital Marketing?</span></h1>
+            <p class="lg-first wm-rise wm-d2">Discover the skills, strategies and opportunities that can help you build a <span class="wm-grad-text">rewarding career in the digital world.</span></p>
             <p class="wm-lead wm-rise wm-d2 dk-only">Experience a 2-hour live webinar<br/>with expert guidance, practical AI demonstrations,<br/>and real-world applications.</p>
             <div class="hm-ctas hm-only wm-rise wm-d2">
               <a class="hm-btn hm-btn-dark" href="#register-form">Get Brochure on WhatsApp</a>
@@ -576,13 +576,13 @@ gtag('js', new Date());
               <li>Get a Clear Roadmap to Start Your AI Journey</li>
               <li>Explore 5+ Powerful AI Tools Through Live Demonstrations</li>
               <li>Understand AI Agents, Task Automation &amp; Real-World Applications</li>
-              <li>Discover New Career Opportunities &ndash; No Coding Required</li>
+              <li>Discover New Career Opportunities</li>
             </ul>
           </div>
 
                     <div class="lg-form wm-rise wm-d2" id="register-form">
             <div class="form_fde_webinar form-class w-form lg-card">
-              <div class="wm-form-bar"><del>₹999</del> – <span style="color:#22c55e;font-weight:700;">FREE</span> · Limited Seats</div>
+              <div class="wm-form-bar"><del>₹999</del> – <span style="color:#22c55e;font-weight:700;">FREE</span> · webinar</div>
               <div class="wm-form-body">
                 <form class="form_form" data-name="Agentic AI Webinar Form" id="wf-form-Lead" method="post" name="wf-form-Lead" novalidate>
                   <h2 class="heading-style-h5">Reserve Your Seat</h2>
@@ -609,8 +609,23 @@ gtag('js', new Date());
                         <option value="fresher">Job Seeker / Fresher</option>
                         <option value="business">Business Owner / Entrepreneur</option>
                         <option value="freelancer">Freelancer</option>
-                        <option value="enthusiast">AI Enthusiast</option>
+                        <option value="homemaker">Home Maker</option>
                       </select>
+                    </div>
+                    <div class="form_field-wrapper span-2 lg-dyn" data-show="student" hidden>
+                      <label class="form_label" for="study-year">Current Year of Study *</label>
+                      <select class="form_input form_select w-input" data-name="Study Year" id="study-year" name="Study-Year" required disabled>
+                        <option value="">Select your year</option>
+                        <option value="1st Year">1st Year</option>
+                        <option value="2nd Year">2nd Year</option>
+                        <option value="3rd Year">3rd Year</option>
+                        <option value="4th Year">4th Year</option>
+                        <option value="Postgraduate / Other">Postgraduate / Other</option>
+                      </select>
+                    </div>
+                    <div class="form_field-wrapper span-2 lg-dyn" data-show="business" hidden>
+                      <label class="form_label" for="business-name">What business are you in / Business name *</label>
+                      <input class="form_input w-input" data-name="Business Name" id="business-name" maxlength="256" name="Business-Name" placeholder="e.g. Retail store, E-commerce, Agency" required disabled type="text"/>
                     </div>
                     <button class="button is-form-submit submit-btn w-button" type="submit">Reserve My Seat →</button>
                     <p class="lg-stepnote">Instant WhatsApp community invite on the next page.</p>
@@ -959,6 +974,7 @@ gtag('js', new Date());
         if (bgVal === 'professional') detail.push(fieldVal('experience') + ' experience', fieldVal('salary') ? 'salary ' + fieldVal('salary') : '');
         if (bgVal === 'fresher') detail.push(fieldVal('qualification'), 'graduated ' + fieldVal('passing-year'));
         if (bgVal === 'student') detail.push(fieldVal('degree'), fieldVal('study-year'));
+        if (bgVal === 'business') detail.push(fieldVal('business-name'));
         detail = detail.filter(Boolean);
 
         var BMA = window.BMA || {};
@@ -977,6 +993,7 @@ gtag('js', new Date());
           graduationYear: fieldVal('passing-year'),
           degree: fieldVal('degree'),
           yearOfStudy: fieldVal('study-year'),
+          businessName: fieldVal('business-name'),
           course: 'Agentic AI & Intelligent Automation',
           pageUrl: window.location.href.split('#')[0]
         }, BMA.getAttribution ? BMA.getAttribution() : {});
