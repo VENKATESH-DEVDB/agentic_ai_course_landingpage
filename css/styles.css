@@ -1917,7 +1917,7 @@ p.wm-limited {
 }
 
 .lg-hero h1 {
-  font-size: clamp(32px, 3.6vw, 48px);
+  font-size: clamp(38px, 4vw, 56px);
   margin: 22px 0 20px
 }
 
@@ -4223,7 +4223,7 @@ dialog.bma-dialog::backdrop {
   /* headline: heavier sans, tighter tracking; gradient kept on phones too */
   .lg-hero .lg-copy>h1 {
     order: 2;
-    font-size: 34px;
+    font-size: 38px;
     line-height: 1.1;
     margin: 12px 0 16px;
     text-wrap: balance
