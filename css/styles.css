@@ -819,7 +819,7 @@ img {
 
 #placement-highlights .placement-track {
   width: max-content;
-  animation: placement-marquee 36s linear infinite
+  animation: placement-marquee 26s linear infinite
 }
 
 #placement-highlights .placement-track:hover {
@@ -852,6 +852,10 @@ img {
 }
 
 @media (max-width: 767px) {
+  #placement-highlights .placement-track {
+    animation-duration: 32s
+  }
+
   #webinar-gains .webinar-books {
     flex-direction: column;
     justify-content: center;
