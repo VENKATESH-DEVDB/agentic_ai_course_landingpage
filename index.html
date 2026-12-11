@@ -572,10 +572,10 @@
       <div class="wm-wrap">
         <div class="lg-grid">
           <div class="lg-copy">
-            <h1 class="wm-rise wm-d1" id="hero-title"><span style="color:#fff">Ignoring AI Skills Today Puts Your Career
-                at</span> <span class="wm-grad-text">Risk Tomorrow!</span></h1>
-            <p class="lg-first wm-rise wm-d2">Build Agentic AI Skills, Unlock Career Opportunities &amp;
-              <span class="wm-grad-text">Grow Your Earning Potential.</span>
+            <h1 class="wm-rise wm-d1" id="hero-title"><span style="color:#fff">Become a Job-Ready
+                </span> <span class="wm-grad-text"> Agentic AI Developer in 2027!</span></h1>
+            <p class="lg-first wm-rise wm-d2">Stay Ahead of the Competition, Build In-Demand Agentic AI Skills .&amp;
+              <span class="wm-grad-text">Explore High-Paying Career Opportunities with Salary Potential of Up to ₹10 LPA</span>
             </p>
             <p class="wm-lead wm-rise wm-d2 dk-only">Experience a 2-hour live webinar<br />with expert guidance,
               practical AI demonstrations,<br />and real-world applications.</p>
@@ -608,93 +608,70 @@
                   name="wf-form-Lead" novalidate>
                   <h2 class="heading-style-h5">Reserve Your Seat</h2>
                   <p class="lg-form-sub">Complete your details to register for the webinar.</p>
-                  <div class="lg-fields">
+                  <div class="lg-fields" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
                     <div class="form_field-wrapper">
                       <label class="form_label" for="name">Full Name *</label>
-                      <input autocomplete="name" class="form_input first-name w-input" data-name="Full Name" id="name"
-                        maxlength="256" name="Full-Name" placeholder="Enter full name" required type="text" />
+                      <input autocomplete="name" class="form_input first-name w-input" data-name="Full Name" id="name" maxlength="256" name="Full-Name" placeholder="Enter full name" required type="text"/>
                     </div>
                     <div class="form_field-wrapper">
                       <label class="form_label" for="phone">Phone Number *</label>
-                      <input autocomplete="tel" class="form_input phone-number phone-input w-input"
-                        data-name="Phone Number" id="phone" inputmode="numeric" maxlength="16" name="Phone-Number"
-                        pattern="[6-9][0-9]{9}" placeholder="Enter phone number" required
-                        title="Enter a valid 10-digit Indian mobile number" type="tel" />
+                      <input autocomplete="tel" class="form_input phone-number phone-input w-input" data-name="Phone Number" id="phone" inputmode="numeric" maxlength="16" name="Phone-Number" pattern="[6-9][0-9]{9}" placeholder="Enter phone number" required title="Enter a valid 10-digit Indian mobile number" type="tel"/>
                     </div>
-                    <div class="form_field-wrapper span-2">
+                    <div class="form_field-wrapper span-2" style="grid-column:1/-1;">
                       <label class="form_label" for="Email">Email Address *</label>
-                      <input autocomplete="email" class="form_input email-address w-input" data-name="Email" id="Email"
-                        maxlength="256" name="Email" placeholder="Enter email" required type="email" />
+                      <input autocomplete="email" class="form_input email-address w-input" data-name="Email" id="Email" maxlength="256" name="Email" placeholder="Enter email" required type="email"/>
                     </div>
-                    <div class="form_field-wrapper span-2">
-                      <label class="form_label" for="background">Your Background *</label>
-                      <select class="form_input form_select w-input" data-name="Background" id="background"
-                        name="Background" required>
-                        <option value="">Select your background</option>
-                        <option value="student-fresher">Student / Fresher</option>
-                        <option value="professional">Working Professional</option>
-                        <option value="business">Business Owner</option>
+                    <div class="form_field-wrapper span-2" style="grid-column:1/-1;">
+                      <label class="form_label" for="background">What best describes your current professional status? *</label>
+                      <select class="form_input form_select w-input" data-name="Professional Status" id="background" name="Background" required>
+                        <option value="">Select one</option>
+                        <option value="professional">Currently Working as an IT / Non-IT Professional</option>
+                        <option value="student">Currently Pursuing a Degree</option>
+                        <option value="business">Business Owner / Entrepreneur</option>
                       </select>
                     </div>
-                    <div class="form_field-wrapper span-2 lg-dyn" data-show="student-fresher" hidden>
-                      <div class="form_field-wrapper span-2">
-                        <label class="form_label" for="sf-q1">Will AI affect your job opportunities? *</label>
-                        <select class="form_input form_select w-input" id="sf-q1" name="AI-Affect-Job" required disabled>
-                          <option value="">Select one</option>
-                          <option>Yes, a lot.</option>
-                          <option>Maybe.</option>
-                          <option>Not sure.</option>
+                    <div class="form_field-wrapper span-2 lg-dyn" style="grid-column:1/-1;" data-show="professional" hidden>
+                      <label class="form_label" for="wp-exp">How many years of professional work experience do you have? *</label>
+                      <select class="form_input form_select w-input" id="wp-exp" name="Work-Experience" required disabled>
+                        <option value="">Select experience</option>
+                        <option>Less than 1 year</option>
+                        <option>1–3 years</option>
+                        <option>3–5 years</option>
+                        <option>5+ years</option>
+                      </select>
+                    </div>
+                    <div class="form_field-wrapper span-2 lg-dyn" style="grid-column:1/-1;" data-show="student" hidden>
+                      <div class="form_field-wrapper span-2" style="grid-column:1/-1;">
+                        <label class="form_label" for="st-qual">What is your educational qualification? *</label>
+                        <select class="form_input form_select w-input" id="st-qual" name="Educational-Qualification" required disabled>
+                          <option value="">Select qualification</option>
+                          <option>B.E.</option>
+                          <option>B.Tech</option>
+                          <option>B.Sc</option>
+                          <option>B.Com</option>
+                          <option>Others</option>
                         </select>
                       </div>
-                      <div class="form_field-wrapper span-2">
-                        <label class="form_label" for="sf-q2">Can you compete without AI skills? *</label>
-                        <select class="form_input form_select w-input" id="sf-q2" name="Compete-Without-AI" required disabled>
-                          <option value="">Select one</option>
-                          <option>Yes, I can.</option>
-                          <option>No, I need AI skills.</option>
+                      <div class="form_field-wrapper span-2" style="grid-column:1/-1;">
+                        <label class="form_label" for="st-status">What is your current academic status? *</label>
+                        <select class="form_input form_select w-input" id="st-status" name="Academic-Status" required disabled>
+                          <option value="">Select status</option>
+                          <option>Completed Graduation</option>
+                          <option>Currently in Final Year</option>
+                          <option>Currently in 1st / 2nd Year</option>
                         </select>
                       </div>
                     </div>
-                    <div class="form_field-wrapper span-2 lg-dyn" data-show="professional" hidden>
-                      <div class="form_field-wrapper span-2">
-                        <label class="form_label" for="wp-q1">Will AI put your job at risk? *</label>
-                        <select class="form_input form_select w-input" id="wp-q1" name="AI-Job-Risk" required disabled>
-                          <option value="">Select one</option>
-                          <option>High risk.</option>
-                          <option>Medium risk.</option>
-                          <option>Low risk.</option>
-                        </select>
-                      </div>
-                      <div class="form_field-wrapper span-2">
-                        <label class="form_label" for="wp-q2">Are you ready for AI changes? *</label>
-                        <select class="form_input form_select w-input" id="wp-q2" name="Ready-For-AI" required disabled>
-                          <option value="">Select one</option>
-                          <option>Fully ready.</option>
-                          <option>Need upskilling.</option>
-                        </select>
-                      </div>
+                    <div class="form_field-wrapper span-2 lg-dyn" style="grid-column:1/-1;" data-show="business" hidden>
+                      <label class="form_label" for="bo-type">What type of business are you currently running? *</label>
+                      <input class="form_input w-input" id="bo-type" maxlength="256" name="Business-Type" placeholder="Enter your business type" required disabled type="text"/>
                     </div>
-                    <div class="form_field-wrapper span-2 lg-dyn" data-show="business" hidden>
-                      <div class="form_field-wrapper span-2">
-                        <label class="form_label" for="bo-q1">Will AI competitors affect your business? *</label>
-                        <select class="form_input form_select w-input" id="bo-q1" name="AI-Competitors" required disabled>
-                          <option value="">Select one</option>
-                          <option>Definitely.</option>
-                          <option>Maybe.</option>
-                          <option>Not sure.</option>
-                        </select>
-                      </div>
-                      <div class="form_field-wrapper span-2">
-                        <label class="form_label" for="bo-q2">Can you grow without AI? *</label>
-                        <select class="form_input form_select w-input" id="bo-q2" name="Grow-Without-AI" required disabled>
-                          <option value="">Select one</option>
-                          <option>Yes, for now.</option>
-                          <option>No, AI is essential.</option>
-                        </select>
-                      </div>
+                    <div class="form_field-wrapper span-2" style="grid-column:1/-1;">
+                      <label class="form_label" for="primary-goal">What is your primary goal in joining the Agentic AI webinar? *</label>
+                      <input class="form_input w-input" id="primary-goal" maxlength="256" name="Primary-Goal" placeholder="Enter your primary goal" required type="text"/>
                     </div>
-                    <button class="button is-form-submit submit-btn w-button" type="submit">Reserve My Seat →</button>
-                    <p class="lg-stepnote">Instant WhatsApp community invite on the next page.</p>
+                    <button class="button is-form-submit submit-btn w-button" type="submit" style="grid-column:1/-1;">Reserve My Seat →</button>
+                    <p class="lg-stepnote" style="grid-column:1/-1;">Instant WhatsApp community invite on the next page.</p>
                   </div>
                 </form>
                 <div class="form_message-success w-form-done" role="status" aria-live="polite">
@@ -928,7 +905,7 @@
       </div>
     </section>
 
-    <!-- CERTIFICATE SECTION -->
+    <!-- CERTIFICATE SECTION 
     <section class="wm-section" id="certificate" aria-labelledby="certificate-title">
       <div class="wm-wrap">
         <div class="wm-sec-head">
@@ -940,7 +917,7 @@
             decoding="async" />
         </div>
       </div>
-    </section>
+    </section>-->
 
     <!-- PLACEMENT HIGHLIGHTS -->
     <section class="wm-section" id="placement-highlights" aria-labelledby="placement-title">
